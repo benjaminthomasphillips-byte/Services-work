@@ -1,5 +1,7 @@
 # Step 4. Building the firm: the base design, version 2
 
+> **Superseded by `step-4-building-the-firm-v3.md` (30 November 2026).** Kept for the record.
+
 Claude. Version 1: 24 November 2026. Version 2: 30 November 2026. This replaces the base design in step 3. It is built on `architecture-v2.md`. The seven level-3 redesigns (`level3-*.md`) are the worked examples.
 
 **What changed in version 2.** It folds in the library review's counter-opinions and specific practice (`library-review/`) and Neon's independent report and addendum. Neon's facts are unchecked: Ben chose not to run the fact-check for now. Every Neon figure is marked *(Neon, unchecked)* and treated as an estimate. The main changes are real review sizing (§2.4), new measures (§5), a new economics section (§5A), stack and safety additions (§6.2, §6.3), a co-insource tier (§7), staged onboarding and the startup-versus-giant question (§8), and a retrofit outline (§10). The change log is at the end.

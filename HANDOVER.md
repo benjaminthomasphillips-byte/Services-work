@@ -51,8 +51,8 @@ These steers came after two failed attempts. Hold to them.
   - `evidence/`, 17 files with row IDs `R-LIB-*` and `R-WEB-*`;
   - `design/inventory-A.md` and `design/inventory-B.md`, work inventories of a 30-person accountancy practice and a 50-person block-management firm.
 - `runs/2026-11-24-ideal-model/`: the current work. Key files, in reading order:
-  1. `architecture-v2.md`: **the consolidated architecture, version 2** (30 November 2026), folding in the library review and Neon's two reports, with a change log. Start here. `architecture-v1.md` is kept, marked superseded.
-  2. `step-4-building-the-firm-v2.md`: **the base design, version 2** (adds an economics section, real review sizing, client-effort measures, staged onboarding, retrofit inputs). `step-4-building-the-firm.md` is v1, superseded. Covers the organisation, principles, who needs to be AI-pilled, the engine, back office and infrastructure, the boundary, the build path from 2027 to 2035, and where a first firm looks most promising.
+  1. `architecture-v3.md`: **the consolidated architecture, version 3** (30 November 2026). Version 2 folded in the library review and Neon's two reports; version 3 answers Neon's review of v2 (live vs waiting review, barriers to competitors, today's law for the first build). Change logs at the end. Start here. v1 and v2 are kept, marked superseded.
+  2. `step-4-building-the-firm-v3.md`: **the base design, version 3** (v2 added economics, real review sizing, client effort, staged onboarding, retrofit inputs; v3 adds stages by firm size, what keeps competitors out and how the firm is financed, and parks probate and home care as first firms). Earlier versions kept, marked superseded. Covers the organisation, principles, who needs to be AI-pilled, the engine, back office and infrastructure, the boundary, the build path from 2027 to 2035, and where a first firm looks most promising.
   3. `step-1-the-engine.md`: the self-improving engine.
   4. `step-2-what-is-left.md`: commoditisation, and what stays scarce.
   5. `step-3c-the-electricity-test.md`: levels 1 to 3, the method for designing from scratch, Pennylane, and Dwelly.

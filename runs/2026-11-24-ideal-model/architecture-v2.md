@@ -1,5 +1,7 @@
 # The architecture of an AI-native services firm, version 2
 
+> **Superseded by `architecture-v3.md` (30 November 2026).** Kept for the record.
+
 Consolidated by Claude. Version 1: 24 November 2026. Version 2: 30 November 2026.
 
 **What changed in version 2.** Version 1 was built from our own seven redesigns and a blind re-score. Version 2 folds in two outside sources that challenged it:

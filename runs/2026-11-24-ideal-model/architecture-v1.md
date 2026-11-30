@@ -1,5 +1,7 @@
 # The architecture of an AI-native services firm, version 1
 
+> **Superseded by `architecture-v2.md` (30 November 2026),** which folds in the library review and Neon's reports. Kept for the record.
+
 Consolidated by Claude, 24 November 2026.
 
 ## How it was derived

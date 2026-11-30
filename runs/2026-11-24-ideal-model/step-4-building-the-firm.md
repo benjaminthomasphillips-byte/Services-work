@@ -1,5 +1,7 @@
 # Step 4. Building the firm: the base design, rewritten around the architecture
 
+> **Superseded by `step-4-building-the-firm-v2.md` (30 November 2026).** Kept for the record.
+
 Claude, 24 November 2026. This replaces the base design in step 3. It is built on `architecture-v1.md`, which was tested on seven services. Those seven redesigns (`level3-*.md`) are the worked examples.
 
 Labels used throughout:

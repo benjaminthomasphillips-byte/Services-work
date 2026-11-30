@@ -51,8 +51,8 @@ These steers came after two failed attempts. Hold to them.
   - `evidence/`, 17 files with row IDs `R-LIB-*` and `R-WEB-*`;
   - `design/inventory-A.md` and `design/inventory-B.md`, work inventories of a 30-person accountancy practice and a 50-person block-management firm.
 - `runs/2026-11-24-ideal-model/`: the current work. Key files, in reading order:
-  1. `architecture-v1.md`: **the consolidated architecture.** Start here.
-  2. `step-4-building-the-firm.md`: **the base design** built on it. Covers the organisation, principles, who needs to be AI-pilled, the engine, back office and infrastructure, the boundary, the build path from 2027 to 2035, and where a first firm looks most promising.
+  1. `architecture-v2.md`: **the consolidated architecture, version 2** (30 November 2026), folding in the library review and Neon's two reports, with a change log. Start here. `architecture-v1.md` is kept, marked superseded.
+  2. `step-4-building-the-firm-v2.md`: **the base design, version 2** (adds an economics section, real review sizing, client-effort measures, staged onboarding, retrofit inputs). `step-4-building-the-firm.md` is v1, superseded. Covers the organisation, principles, who needs to be AI-pilled, the engine, back office and infrastructure, the boundary, the build path from 2027 to 2035, and where a first firm looks most promising.
   3. `step-1-the-engine.md`: the self-improving engine.
   4. `step-2-what-is-left.md`: commoditisation, and what stays scarce.
   5. `step-3c-the-electricity-test.md`: levels 1 to 3, the method for designing from scratch, Pennylane, and Dwelly.
@@ -89,7 +89,7 @@ These steers came after two failed attempts. Hold to them.
 
 ## 4. Where the thinking stands
 
-**The architecture, in one paragraph** (from `architecture-v1.md`). An AI-native services firm:
+**The architecture, in one paragraph** (from `architecture-v1.md`; see `architecture-v2.md` for the updated version). An AI-native services firm:
 - keeps a shared, live record of the thing it serves, with authority to act held in that record;
 - acts where its client's acts take effect, in whatever money position its legal role requires, within policies written in layers by those with the right to write them;
 - sells conditions kept true and moments made fast, and backs its promises with capital;

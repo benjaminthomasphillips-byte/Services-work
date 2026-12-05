@@ -1,117 +1,94 @@
-# Prompt: find and test roll-up ideas in the equine industry
+# Prompt: equine roll-up opportunities, idea assessment then deal sourcing
 
-Paste everything below the line into a Claude Code session that can search the web, start sub-agents and use the `deal-sourcing-scraper` skill. Fill in the settings first; every one has a default, so the run does not need to stop and ask.
+Written 5 December 2026. Paste everything below the line into a Claude Code session that has these two repositories attached:
 
-The run has two parts. Part 1 is idea assessment: find the roll-up ideas worth having and rank them. Part 2 runs the deal-sourcing scraper on the one or two ideas Ben picks. There is a checkpoint between them. Part 2 is not started until Ben has chosen.
+- `benjaminthomasphillips-byte/new-idea-assessment`, which holds the idea-assessment method and its skills;
+- `benjaminthomasphillips-byte/Services-work`, where the run is saved.
 
-Rough cost: Part 1 is about 6 to 8 sub-agents. Part 2 depends on the size of the universe; a UK scrape of one sub-sector is typically a few hundred firms and a few hours of run time.
+The prompt adds no method rules of its own. It starts the method's **Discover** block, stops for Ben at the decision page, and then runs the **deal-sourcing-scraper** on the candidates Ben picks.
+
+Fill in the settings first. A setting marked "not stated" stays unset. The run treats it as an open question for step 0 and does not invent a value. An earlier run emptied a shortlist on thresholds the AI had made up.
 
 ---
 
-## Settings (Ben edits these; defaults apply if left alone)
+## Settings (Ben edits these)
 
-- **GEOGRAPHY:** UK first. Ireland and the Netherlands as a second look only if a UK idea is already consolidated.
-- **TICKET:** platform buy of £1m to £5m EBITDA, bolt-ons of £0.2m to £1.5m EBITDA. Use these to judge whether enough targets exist.
-- **TARGET SIZE FOR SCRAPE:** 5 to 100 employees, or turnover £0.5m to £15m where filed.
-- **OWNERSHIP FILTER:** exclude firms already owned by PE, a corporate group or a franchise. Keep founder-owned and family-owned firms. Flag owners likely to be over 55 where it can be seen.
-- **AI LENS:** yes. Ask of each idea whether an AI-native operating model (see `runs/2026-11-24-ideal-model/architecture-v3.md`) changes the economics of the roll-up, and how. Don't let this lens decide the ranking on its own.
-- **IDEAS TO CARRY INTO PART 2:** 2.
-- **CHECKPOINT:** yes. Stop after Part 1 and show Ben the ranked list.
-- **OUTPUT FOLDER:** `runs/<today's date>-equine-rollup/`.
+- **THEME:** roll-up opportunities in the equine industry.
+- **INTENDED USE:** a shortlist of equine roll-up candidates, so Ben can choose one or two to source targets for.
+- **GEOGRAPHY:** not stated. Ask at step 0. The recommended reading is UK first, with one or two other countries compared on the same rows.
+- **CHEQUE SIZE / PLATFORM SIZE:** not stated.
+- **SCRAPE THRESHOLDS (employees, revenue):** not stated. Set these at the Stage B checkpoint, not before.
+- **OWNERSHIP:** existing PE, corporate and AI buyers go in a column. They are never used as a filter in Stage A.
+- **OUTPUT:** `Services-work/runs/<YYYY-MM-DD>_discover-equine-rollup/`, on this session's branch. Runs are not committed to `new-idea-assessment` (see its `CLOUD.md`).
 
-## 1. The job
+## Stage A: idea assessment (Discover mode)
 
-Ben invests in and helps run services businesses. He wants to know whether there is a good roll-up to build in the equine industry, and if so, which one and who the targets are.
+1. **Use the `idea-assessment` skill.** Read, in this order:
+   - `CLOUD.md` in the `new-idea-assessment` repository, because this is a cloud session;
+   - `START_HERE.md` and `OWNER_NOTE.md`;
+   - `.claude/memory-snapshot/MEMORY.md`, then the notes it lists that bear on this task. At least these:
+     - `rollup-reference-not-vertical`;
+     - `discover-from-signals-not-sectors`;
+     - `map-activity-before-solution`;
+     - `stay-on-governing-question`;
+     - `use-method-by-default`;
+     - `discount-incumbent-digital-claims`;
+     - `summary-overstates-evidence`;
+   - `_shared/OWNER_STANDARDS.md`.
 
-He wants a view he can act on and argue with, not a market report. A good result says which ideas are worth chasing, which are already taken, which are traps, and why. It ends with real company names.
+   Then follow the **Discover** block in `07_LAUNCH.md`, with the theme and intended use above. The method governs wherever this prompt is silent.
 
-## 2. How to work (Ben's standing rules)
+2. **Frame the ask first (method step 0).** "Equine roll-up" can be read several ways, and the readings lead to different propositions. Some of them:
+   - one fragmented trade, consolidated (vets, farriers, livery, feed merchants, transport, tack and saddlery, therapists, insurance broking, and others);
+   - a cross-trade roll-up built around the horse owner's recurring spend;
+   - a regional cluster of different equine services;
+   - an AI-enabled roll-up, where the mechanism is the point and equine is one application;
+   - the large-cap route: taking a scaled equine incumbent private.
 
-- Plain English, British spelling, short sentences.
-- For any claim the ranking rests on, give: the claim; the mechanism and who gains; what is visible today; the strongest counter-argument; what follows. Label it **[seen]**, **[reasoned]** or **[conjecture]**.
-- Reason forward where evidence is thin. Don't make everything evidence-bound, and don't assert without reasoning.
-- Lead with what is non-obvious. Name hygiene as hygiene.
-- Activity is not outcome. A deal announcement is one data point, not a trend. Find out who is writing and what they gain.
-- Reviewers you start are agents writing in character. Never present them as real people.
+   Run the quick searches for existing players. Then ask Ben one to three multiple-choice questions, covering at least geography and which readings are in scope, before writing `00_BRIEF.md`. Treat any segment Ben names as a lead, not the scope.
 
-## 3. Part 1: idea assessment
+3. **Map the activity before ranking anything.**
+   - Start from what a horse owner, yard or stud must buy over a year.
+   - Segment by the distinctions that change the economics, with customer, payer and "depends on consumers or government" columns on each line.
+   - Much equine spend is paid by individual owners. Ben is less drawn to consumer-dependent lines, but that is an evaluation preference: keep those lines visible and never drop them early.
 
-### Step 1: map the industry
+4. **Discover from signals, not a preset list.** Use the `03` starting points country by country:
+   - business-transfer marketplaces;
+   - registers with ageing owners;
+   - licence registers;
+   - capacity rationing and complaints;
+   - trade press reading filed accounts.
 
-Build a map of the UK equine economy as a set of service and product segments. Start from this list, then add what it misses:
+   Existing consolidators go in a column. Crowding is a question about price and entry, not a reason to exclude.
 
-- equine veterinary practices and referral hospitals;
-- farriery;
-- equine dentistry, physiotherapy, chiropractic and other therapists;
-- livery yards, studs and breeding services;
-- riding schools and equestrian centres;
-- horse transport, boxes and trailers (hire, sales, servicing);
-- feed, bedding and forage merchants;
-- saddlery, tack and equestrian retail (shops and online);
-- saddle fitting, rug washing and repair;
-- arena, stable and surface construction;
-- equine insurance broking;
-- events, competition venues and their services;
-- training, education and qualifications;
-- equine software, records and booking platforms.
+5. **Compare on equal terms.** Give each candidate segment or route the same budget and the same columns before developing any one of them. Name the deciding variable in the round contract, and show coverage beside any ranking.
 
-For each segment, estimate: number of UK businesses; typical size; how fragmented it is; who already consolidates it (name the groups and their backers); and roughly how much is left unconsolidated. Say where each number comes from. Use Companies House SIC codes, trade bodies (for example the British Equestrian Trade Association, the British Horse Society, the Worshipful Company of Farriers and the Farriers Registration Council, and the BEVA) and market reports, but check each source's claim rather than repeat it.
+6. **Write the outputs:**
+   - `PROPOSITIONS.md`, with at least three propositions;
+   - quick assessments on the strongest two to four, because the intended use is a shortlist;
+   - an independent conclusion audit (method 7.1);
+   - `DECISION.md` on format section 14.
 
-### Step 2: screen
+7. **Stop at `DECISION.md`** and close as `START_HERE.md` step 7 says. If Ben does not reply, the run is parked.
 
-Score every segment against these screens. Show the score and one line of reasoning for each.
+## Stage B: deal sourcing (only for candidates Ben picks)
 
-1. **Fragmentation:** are there enough independent firms at the target size?
-2. **Recurring revenue:** is spend repeat and hard to cut (care, feed, livery) or one-off and discretionary?
-3. **Owner exit pressure:** ageing owners, no successors, licensing or regulatory burden that pushes sales.
-4. **Synergies a group can actually capture:** buying, routing, shared back office, referral flow, pricing, cross-selling to the same horse owner.
-5. **Already taken:** how far existing consolidators (for example in equine vets) have gone, and what multiples they paid. A taken segment can still offer bolt-ons or a niche, so say which.
-6. **Downside:** the cost-of-living squeeze on leisure riders, horse numbers, weather, welfare and regulatory risk, key-person risk (farriers, vets), and whether value walks out with the practitioner.
-7. **AI lens:** where work could be redesigned, not just automated (scheduling and routing across a region, records, diagnostics, client communication, buying). Does this create an edge over existing consolidators?
-8. **Exit:** who would buy the group at the end, and at what kind of multiple.
+1. Use the `deal-sourcing-scraper` skill from `new-idea-assessment/.claude/skills/`; it is newer than the synced copy. Read its `SKILL.md` and `country_profiles/` for each country in scope. If no profile exists for a country, use `template.md`.
+2. Answer its pre-flight questions from Ben's choices on `DECISION.md`. The default purpose is **market mapping**, which tiers on data completeness only. Size and ownership thresholds apply only if Ben sets them at this checkpoint. If he doesn't, keep ownership as columns.
+3. Follow its mandatory gates: the source coverage gate (Phase 0) and the API and detection smoke test (Phase 0.5). For equine, the sources to evaluate include:
+   - professional registers (farriers, vets treating horses, approved riding centres);
+   - trade-association member lists;
+   - local-authority licences for riding establishments and livery;
+   - Companies House by SIC code.
 
-### Step 3: build the ideas
+   Check each one's terms before scraping it. Sole traders and partnerships with no company number stay in the list and are marked "unincorporated".
+4. **Keys.**
+   - The scraper's Hyperbrowser and Firecrawl keys load from the skill's `scripts/.env`, as `CLOUD.md` describes. Don't copy them anywhere.
+   - If a Companies House key is needed, ask Ben through the secure credential form, never in chat.
+5. **Outputs for each candidate:** the tiered Excel file the skill produces, a handover note in the skill's template, and a one-page summary. The summary compares the universe found with the Stage A estimate and says whether the scrape changes the view on `DECISION.md`.
 
-From the screen, write up the best 5 to 8 roll-up ideas. An idea can be one segment, a combination (for example, "everything a horse owner pays for monthly, under one account") or a regional cluster. For each:
+## Boundaries for both stages
 
-- the thesis in two sentences;
-- why now;
-- the platform and the bolt-on profile;
-- rough size of the target universe;
-- the value-creation plan in five lines;
-- the bear case, written as strongly as you can;
-- what would have to be true, and how to test it cheaply in a week.
-
-### Step 4: test the ideas
-
-Start a small, balanced review panel, each reviewing all ideas independently, without seeing each other's notes:
-
-- a roll-up investor who has backed buy-and-build platforms;
-- an equine practitioner who has run a yard or practice;
-- an operator who has integrated acquisitions in a fragmented trade;
-- a builder of AI-native services firms.
-
-Then rank the ideas. Say what the panel agreed on, where it split, and where you overrule it and why.
-
-### Checkpoint
-
-Write `part1-idea-assessment.md` in the output folder and stop. Show Ben the ranked list, one paragraph per idea, and ask which ideas to carry into Part 2. Default if he says "go": the top two.
-
-## 4. Part 2: deal sourcing
-
-Use the `deal-sourcing-scraper` skill for each chosen idea. Its pre-flight questions are answered by the settings above and by the idea itself. Specific steers:
-
-- **Phase 0, sources:** prefer trade-body and registry lists over general directories. Candidates include the Farriers Registration Council register, the RCVS Find a Vet register (practices treating horses), BHS approved centres, BETA membership, local-authority riding establishment licences and Companies House SIC codes. Check which ones exist, are current and may be scraped under their terms. Write the plan before scraping.
-- **Phase 2, websites:** UK firms show their company number in the footer, on the contact page or on the privacy page. Many small equine firms are sole traders or partnerships with no company number. Keep them, mark them "unincorporated", and don't count them as failures.
-- **Phase 3, enrichment:** use the Companies House API for status, incorporation date, SIC codes, filed accounts, officers (with ages, for the exit-pressure screen) and persons with significant control (for the ownership filter). It needs an API key. Ask Ben for it through the secure credential form, never in chat.
-- **Phase 4, filtering:** apply the settings, then add two columns the skill does not have by default: `owner_age_signal` and `fit_note` (one line on why the firm fits the thesis).
-- Respect rate limits and robots.txt. Save checkpoints as the skill describes.
-
-### Output
-
-For each idea, in the output folder:
-
-- `<idea>-targets.xlsx`, tiered as the skill describes, with the two extra columns;
-- `<idea>-summary.md`: the size of the universe found, against the estimate in Part 1; the top 20 targets with one line each; gaps in coverage; and whether the scrape changes the view of the idea.
-
-Finish with a short note to Ben: what you found, what surprised you, and what to do next week.
+- No outside contact. Answer what the desk can, and name what only a person could.
+- Don't amend the method, the format or the skills during the run. Put proposed changes in `RUN_NOTE.md`.
+- Commit and push the run folder to this session's branch of `Services-work`. If any shared file in `new-idea-assessment` is changed, say so prominently in the closing message.

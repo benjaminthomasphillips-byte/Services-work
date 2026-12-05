@@ -18,6 +18,7 @@ Fill in the settings first. A setting marked "not stated" stays unset. The run t
 - **GEOGRAPHY:** not stated. Ask at step 0. The recommended reading is UK first, with one or two other countries compared on the same rows.
 - **CHEQUE SIZE / PLATFORM SIZE:** not stated.
 - **SCRAPE THRESHOLDS (employees, revenue):** not stated. Set these at the Stage B checkpoint, not before.
+- **WHO PAYS:** consumer-paid (horse owners) and business-paid lines are judged on equal terms. Ben's instruction for this run (5 December 2026): "dont worry about b2c vs b2b". This replaces, for this run only, the evaluation preference in the `map-activity-before-solution` note. Record it in `00_BRIEF.md` as confirmed scope.
 - **OWNERSHIP:** existing PE, corporate and AI buyers go in a column. They are never used as a filter in Stage A.
 - **OUTPUT:** `Services-work/runs/<YYYY-MM-DD>_discover-equine-rollup/`, on this session's branch. Runs are not committed to `new-idea-assessment` (see its `CLOUD.md`).
 
@@ -49,8 +50,8 @@ Fill in the settings first. A setting marked "not stated" stays unset. The run t
 
 3. **Map the activity before ranking anything.**
    - Start from what a horse owner, yard or stud must buy over a year.
-   - Segment by the distinctions that change the economics, with customer, payer and "depends on consumers or government" columns on each line.
-   - Much equine spend is paid by individual owners. Ben is less drawn to consumer-dependent lines, but that is an evaluation preference: keep those lines visible and never drop them early.
+   - Segment by the distinctions that change the economics, with customer and payer columns on each line.
+   - Much equine spend is paid by individual owners. That is neither a plus nor a minus here (see WHO PAYS). Judge each line on its economics: whether spend recurs, how fragmented the trade is, what a group can actually capture, and the exit.
 
 4. **Discover from signals, not a preset list.** Use the `03` starting points country by country:
    - business-transfer marketplaces;

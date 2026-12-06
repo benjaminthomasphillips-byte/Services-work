@@ -44,9 +44,27 @@ Results are summarised in `00_BRIEF.md`. Ben was then asked three framing questi
 
 ## Round ledger
 
-| Candidate | Budget (searches) | Spent | Status |
+Spend is reported by each strand in its own file. Totals: R1 about 27 searches, R2 about 36 (vets 16, farriery 11, therapists 9), R3 about 47 (livery 22, studs 14, events 11), R4 about 48 plus 14 fetches, R5 about 35. The shared search budget ran out late in R2 (therapists), R3 (events), R4 (insurance) and R5 (Sweden).
+
+| Candidate | Budget (searches) | Spent (approx.) | Status after round 1 |
 |---|---|---|---|
-| (filled at round end) | | | |
+| 1 Equine vets | 6–10 | 16 + R5 signals | Quick assessment (C) |
+| 2 Farriery | 6–10 | 11 + R5 signals | Proposition P6; not quick-assessed (transfer weak) |
+| 3 Dental and therapists | 6–10 | 9 (cut short) | Parked |
+| 4 Livery and riding schools | 6–10 | 22 | Quick assessment (A) |
+| 5 Studs and breeding | 6–10 | 14 | Parked |
+| 6 Feed, forage, bedding | 6–10 | 9 | Proposition P8 |
+| 7 Tack and saddlery | 6–10 | 10 | Parked (counter-example) |
+| 8 Rug care | 6–10 | 5 | Parked (component of P2) |
+| 9 Transport | 6–10 | 9 + APHA count | Quick assessment (B) |
+| 10 Arena, stable, fencing | 6–10 | 8 | Proposition P10 |
+| 11 Insurance | 6–10 | 7 (cut short) | Proposition P9 |
+| 12 Events | 6–10 | 11 (cut short) | Parked |
+| 13 Cross-trade bundle | built from others | — | P2, a variant of A |
+| 14 Regional cluster | built from others | — | Not developed separately; untouched as a stand-alone proposition |
+
+Over budget: livery (22) and studs (14) and vets (16). The reason is the strands' own allocation; the ranking does not rest on depth (see the audit).
+Thin countries: Belgium and Denmark in every trade; Sweden partly.
 
 ## Decisions and corrections
 

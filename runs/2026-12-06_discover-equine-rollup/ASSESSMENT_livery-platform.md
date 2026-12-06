@@ -13,8 +13,10 @@
 - **Rationing.** Riders and owners join waiting lists while riding schools and yards close:
   - UK: 1,747 schools in 2018, 1,497 or fewer now; half of centres keep a waitlist averaging 20 names.
   - Germany: the national federation reports "long waiting lists and ever fewer riding schools".
-  - Ireland: approved centres fell from 220 to 150.
-  - Netherlands: livery yards report waiting lists.
+  - Ireland: membership of the riding-establishments association (AIRE) fell from 220 to 150 over 15 years.
+  - Netherlands: livery yards report waiting lists (one accountants' panel, Medium).
+  - Counter-signals: Saxon yards are 92.8% full, not over-full, and some Dutch riding schools close for falling custom.
+  - Most waiting-list evidence is for riding-school lessons. Lesson revenue depends on instructors and is weaker on transfer than livery.
 - **Stated cause.** Staff, costs and owners retiring, not demand (R3: BHS, British Equestrian, the German federation, the Irish association).
 
 **Why now.** Three pressures meet:
@@ -48,7 +50,7 @@ Together they push small operators out while demand holds.
 
 **Obstacles, classified.**
 - **Delivery and economic problem: small per-site earnings.** Illustration, as a formula with labelled inputs:
-  - Saxony's median yard: 16 places × €376 a month × 12 ≈ €72k revenue (inputs sourced, High, one German state; the product is derived).
+  - Saxony's median yard: 16 places × €360 median price a month × 12 × 92.8% occupancy ≈ €64k revenue; with the €376 mean price, about €67k (inputs sourced, High, one German state; the product is derived).
   - The top quarter of Saxon yards (30–85 places): about €135k–€380k (derived).
   - The Flanders average is 29 livery and 18 school horses per business (sourced).
   - So a group needs tens of sites to reach a platform scale. "Tens" is an analyst inference, not a threshold Ben set.
@@ -62,15 +64,15 @@ Together they push small operators out while demand holds.
 |---|---|---|---|---|---|
 | Definition; who holds the state | The owner chooses and pays. The yard holds the horse's daily state and receives the farrier and vet. | R1, R3 | Medium | The yard is the natural hub for P2. | Share of horses at livery against home-kept, by country (desk). |
 | Pricing basis and capture | Monthly fee. NL 2023: livery revenue +15% to a record; "price rises rarely lose customers; often waiting lists". Costs up 15%. | R1 row NL (ABAB / Hippische Monitor 2024) | Medium (accountants' panel) | The provider keeps cost pass-through where capacity is short (DV-11, contract or monthly). | Is NL typical? Same data for DE and UK (desk). |
-| Fragmentation by size band | FR: 13,379 sport/leisure equine businesses, 5,719 employers. Saxony: median 16 places, 25% at 30–85. UK BEF audit: most schools are sole traders with fewer than 20 horses and 1–5 paid staff. | R3, R1 | High (FR, Saxony); Medium (UK) | Plenty of firms, few of size (EV-11): the runway is the larger quarter. | Employer counts at 30+ places, by country (statistics offices, NACE 93.19 / 85.51). |
-| Who is buying | No PE or corporate group found. UCPA (an association) runs 17 centres in France, mostly for councils. | R3 | Medium (absence is a coverage statement) | Entry price is likely property-led, not a platform multiple. | Local-language search for "Reitanlagen Gruppe", "groupe centres équestres" (desk). |
-| Capacity and scarce inputs | The constraint is staff and horses, not customers. 44% of UK centres lack paid staff; 75% operating capacity. | R3 (British Equestrian, 2023) | Medium | The group lever is people: recruiting, training, pay and rotas. | Does a group recruit better? Ask UCPA's or a multi-site operator's numbers (person). |
+| Fragmentation by size band | FR: 13,379 sport/leisure equine businesses, 5,719 employers (all equine sport and leisure, not livery only). Saxony: median 16 places, 25% at 30–85. UK BEF audit: most schools are sole traders with fewer than 20 horses and 1–5 paid staff. | R3, R1 | High (FR, Saxony); Medium (UK) | Plenty of firms, few of size (EV-11): the runway is the larger quarter. | Employer counts at 30+ places, by country (statistics offices, NACE 93.19 / 85.51). |
+| Who is buying | No PE or corporate group found. UCPA (an association) runs 17 centres in France, mostly for councils (Medium, self-reported). | R3 | Medium (absence is a coverage statement) | Entry price is likely property-led, not a platform multiple. | Local-language search for "Reitanlagen Gruppe", "groupe centres équestres" (desk). |
+| Capacity and scarce inputs | The constraint is staff and horses, not customers. 44% of UK centres lack enough paid staff; 75% operating capacity. | R3 (British Equestrian, 2023) | Medium | The group lever is people: recruiting, training, pay and rotas. | Does a group recruit better? Ask UCPA's or a multi-site operator's numbers (person). |
 | Premises | Land-heavy. Sales are priced as property. SE: schools do better where the municipality owns the site. | R3 | High (SE), Low (listings) | Returns may be property returns. P1b avoids the land. | Operating earnings separate from rent (consenting firm). |
 
 ## 5. Judgment
 
-My current view is that this is **the best current candidate among single-trade roll-ups on the transfer variable**, and an **open question on per-site economics**.
-- **Outweighing:** monthly, premises-held revenue with waiting lists and accepted price rises.
+My current view is that the **livery fee basis is the strongest transfer evidence in the set**: a monthly fee tied to the premises (a product description, High in Saxony). Retention after a sale is not measured. Per-site economics are an **open question**.
+- **Outweighing:** monthly, premises-held revenue. Livery waiting lists and accepted price rises are shown for the Netherlands only (one panel, Medium); UK waiting lists are mostly for lessons.
 - **Weighed against:** micro per-site revenue and land-heavy capital.
 - **Weakest premise:** that a group can open rationed capacity, given that the constraint is staff. That is a labour problem a group may solve only at the margin.
 - **What would change it:** margins by yard size, plus one multi-site operator's staffing record.
@@ -95,7 +97,7 @@ My current view is that this is **the best current candidate among single-trade 
 ## 7. Disposition
 
 **Advance to the shortlist** as one of the candidates Ben may pick for Stage B.
-- **Stage B fit:** in sourcing, filter for yards of 30 or more places, not all yards.
+- **Stage B fit:** in sourcing, flag yards of 30 or more places. That is an analyst sensitivity from Saxon data, not a threshold Ben set. Sourcing covers all confirmed countries unless Ben narrows them.
 - **Rival kept:** P1b.
 - **P2 reshaped:** treated as an extension of P1, not a separate roll-up.
 - **Reopening trigger** (if deprioritised): margins by size show earnings below group overhead at realistic site counts.

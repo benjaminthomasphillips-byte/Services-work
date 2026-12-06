@@ -38,7 +38,7 @@
 - sells to agents and sales houses on volume terms.
 
 **Obstacles, classified.**
-- **Evidence gap: whether revenue follows people.** Former Peden staff founded a rival (Medium), which suggests relationships can walk (DS-06).
+- **Evidence gap: whether revenue follows people.** Former Peden staff founded a rival (Low), which suggests relationships can walk (DS-06).
 - **Evidence gap: EU supply.** No national counts outside GB.
 - **Varies by geography:** EU authorisation is by district in Germany, RVO in the Netherlands, Jordbruksverket in Sweden.
 - **Delivery problem:** capital-heavy fleets and insurance.
@@ -57,8 +57,8 @@
 
 ## 5. Judgment
 
-My current view is that this is **a credible, under-researched candidate with the best evidence of firm-held permits**.
-- **Outweighing:** firm-level authorisations, a countable GB supply, regulation in flux and almost no visible buyers.
+My current view is that this is **a credible, under-researched candidate with the best evidence in the set of a permit held by the firm**. Revenue transfer is open, and the count covers long-journey (Type 2) authorisations only; domestic Type 1 operators are uncounted.
+- **Outweighing:** firm-level authorisations, a countable GB supply (about 118 by name, approximate), regulation in flux, and few visible buyers in English-language searches.
 - **Weighed against:** unmeasured revenue transfer and no EU counts.
 - **Weakest premise:** that professional accounts stay with the firm after the founder leaves.
 - **What would change it:** filed accounts of 10 to 20 of the GB firms showing size, plus one founder-exit case showing whether accounts stayed.
@@ -66,7 +66,7 @@ My current view is that this is **a credible, under-researched candidate with th
 
 **Conclusion type:** best current judgment. **Evidence:** High on supply count and permits; Low on economics and transfer.
 
-**Owner fit.** `OWNER_NOTE.md` (11 Nov 2026): "The fund can look at logistics, haulage and freight forwarding." P3 is a haulage business, so this fits the fund's stated scope. Cheque size, geography and the other things the note lists as not stated remain unknown. The attractiveness view above was formed without them.
+**Owner fit (conditional).** `OWNER_NOTE.md` (11 Nov 2026): "The fund can look at logistics, haulage and freight forwarding." That live-horse transport counts as "haulage" is an inference, so the fit is plausible, not confirmed. The note does not rank other sectors lower; they are simply not stated. This is not a tiebreak against A or C. Cheque size, geography and the other things the note lists as not stated remain unknown. The attractiveness view above was formed without them.
 
 **AI.** Useful but not decisive: load matching and border-document preparation. The case stands without AI on density and compliance alone.
 

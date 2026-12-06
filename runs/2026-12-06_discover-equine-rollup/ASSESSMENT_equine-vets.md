@@ -50,7 +50,7 @@ P5 is the variant that avoids the price contest. It is sold to practices that ca
 
 | Point | What is held | Source | Confidence | Implication | Open question and route |
 |---|---|---|---|---|---|
-| Supply | FR: 680 exclusive equine vets (464 self-employed) plus 487 mainly-equine. DE: 989 self-employed vets listing horses; 59 recognised clinics. | Ordre 2021; BTK 2025 (R2) | High | Real supply; size bands unknown. | Practices with 3+ vets, by country (desk, registers). |
+| Supply | FR (31 Dec 2021): 680 exclusive equine vets (464 self-employed) plus 487 mainly-equine. DE: 989 self-employed vets listing horses; 59 recognised clinics. | Ordre 2021; BTK 2025 (R2) | High | Real supply; size bands unknown. | Practices with 3+ vets, by country (desk, registers). |
 | Who is buying | Altano (to Bridgepoint), Equine Care Group (CNP, Gimv), VetPartners, IVC Evidensia, CVS. No prices disclosed. | R2 | High (deals); open (prices) | The thesis is in the price; the entrant competes with synergy buyers (OW-19). | Filed consideration a year after UK deals (desk, Companies House). |
 | Who holds the state; transfer | Hospital, lab and referral work is premises-held; ambulatory work follows the vet (inference). | R2 | Inference | Buy hospitals and referral hubs, not solo ambulatory vets. | Retention after sale (person, consenting firm). |
 | Regulation | FR vet-majority rule (Conseil d'État 2023, refined Oct 2026); IE has no rule; UK reform adds practice standards; DE varies. | R2 | High (FR, IE); Medium (DE) | The route differs by country. | DE state rules (desk). |
@@ -58,12 +58,12 @@ P5 is the variant that avoids the price contest. It is sold to practices that ca
 
 ## 5. Judgment
 
-My current view is that **equine vets are the best business in the set but the most contested entry**.
-- **Outweighing:** strong underlying demand, insured referral revenue and proven group economics (two groups changing hands).
+My current view is that **equine vets are the most investor-validated thesis in the set, with economics unmeasured, and the most contested entry**.
+- **Outweighing:** strong underlying demand and insured referral revenue (inference). Two groups changing hands shows investor appetite, not measured economics (EV-04).
 - **Weighed against:** a new vehicle's weak position against funded specialist buyers.
 - **Weakest premise:** that an unclaimed geography exists at succession prices.
 - **What would change it:** a map of Altano's and Equine Care Group's sites against practice counts per country. That shows where the white space is, or whether there is none.
-- **Until then:** P4 is a "back, partner or sell-to" route more than a platform route. P5 (out-of-hours network) is the more distinctive idea and needs a payer check.
+- **Until then:** a build-to-sell to a specialist group is a hypothesis, not a finding. P4 is a "back, partner or sell-to" route more than a platform route. P5 (out-of-hours network) is the more distinctive idea and needs a payer check.
 
 **Conclusion type:** best current judgment (P4); open question (P5). **Evidence:** High on deals and supply; open on prices and white space.
 

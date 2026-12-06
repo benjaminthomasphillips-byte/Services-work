@@ -44,11 +44,11 @@ Results are summarised in `00_BRIEF.md`. Ben was then asked three framing questi
 
 ## Round ledger
 
-Spend is reported by each strand in its own file. Totals: R1 about 27 searches, R2 about 36 (vets 16, farriery 11, therapists 9), R3 about 47 (livery 22, studs 14, events 11), R4 about 48 plus 14 fetches, R5 about 35. The shared search budget ran out late in R2 (therapists), R3 (events), R4 (insurance) and R5 (Sweden).
+Spend is reported by each strand in its own file. Totals: about 280 searches and fetches (R1 about 27; R2 to R5 about 250 by the auditor's count). Per-trade figures below are approximate; the strands' own counts and the auditor's differ for vets (16 against about 25) and events (11 against about 6). The shared search budget ran out late in R2 (therapists), R3 (events), R4 (insurance) and R5 (Sweden).
 
 | Candidate | Budget (searches) | Spent (approx.) | Status after round 1 |
 |---|---|---|---|
-| 1 Equine vets | 6–10 | 16 + R5 signals | Quick assessment (C) |
+| 1 Equine vets | 6–10 | about 16–25 incl. R5 signals | Quick assessment (C) |
 | 2 Farriery | 6–10 | 11 + R5 signals | Proposition P6; not quick-assessed (transfer weak) |
 | 3 Dental and therapists | 6–10 | 9 (cut short) | Parked |
 | 4 Livery and riding schools | 6–10 | 22 | Quick assessment (A) |
@@ -59,9 +59,9 @@ Spend is reported by each strand in its own file. Totals: R1 about 27 searches, 
 | 9 Transport | 6–10 | 9 + APHA count | Quick assessment (B) |
 | 10 Arena, stable, fencing | 6–10 | 8 | Proposition P10 |
 | 11 Insurance | 6–10 | 7 (cut short) | Proposition P9 |
-| 12 Events | 6–10 | 11 (cut short) | Parked |
+| 12 Events | 6–10 | about 6–11 (cut short) | Parked |
 | 13 Cross-trade bundle | built from others | — | P2, a variant of A |
-| 14 Regional cluster | built from others | — | Not developed separately; untouched as a stand-alone proposition |
+| 14 Regional cluster | built from others | — | Proposition P11 added after the audit; not assessed |
 
 Over budget: livery (22) and studs (14) and vets (16). The reason is the strands' own allocation; the ranking does not rest on depth (see the audit).
 Thin countries: Belgium and Denmark in every trade; Sweden partly.
@@ -69,3 +69,23 @@ Thin countries: Belgium and Denmark in every trade; Sweden partly.
 ## Decisions and corrections
 
 - 5 Dec: Ben said "dont worry about b2c vs b2b". Recorded as confirmed scope for this run.
+
+## Independent audit and what it changed (6 Dec 2026)
+
+Reviewer: a fresh Claude sub-agent (Opus 5.5), without the drafting conversation. File: `AUDIT.md`. Fixes applied:
+
+| # | Finding | Action | Kept, narrowed or withdrawn |
+|---|---|---|---|
+| 1 | Cross-trade reading dropped; candidate 14 neither proposed nor parked; "none untouched" wrong | P11 added; theme D on the decision page; wording corrected | Corrected |
+| 2 | Stage B geography narrowed without sign-off; AT, CH, LU not disclosed | A: all confirmed countries. B: GB first, with the reason (only GB publishes a list). Owner asked about AT, CH, LU | Corrected |
+| 3 | "Least contested" used to rank | Order relabelled a layer-E price judgment; A, B, C unranked on D1/D2 | Narrowed |
+| 4 | No coverage line; ledger and search totals wrong | Coverage line per option; ledger corrected | Corrected |
+| 5 | Farriery "fails on transfer" | "Weak on transfer (inference)"; D1 comparable to B | Narrowed |
+| 6 | Transport owner fit overstated | Made conditional; not a tiebreak | Narrowed |
+| 7 | Livery rationing mixed lessons and livery | Split; counter-signals added | Narrowed |
+| 8 | Vets "best business", "proven economics" | "Most investor-validated; economics unmeasured" | Narrowed |
+| 9 | Owner message stated hypotheses as findings; overstated what the scrape shows | Message rewritten | Corrected |
+| 10 | Parked trades: tack, studs, insurance, events, therapists | Wording corrected; coverage gaps stated | Narrowed |
+| 11 | Number mismatches (44% "enough" staff; AIRE membership; Peden Low; UCPA Medium; FR 5,719 scope; FR 2021 date; Saxony arithmetic) | All corrected | Corrected |
+
+**Diagnosis (method 8.1).** Fix 1: the workflow created the wrong incentive. Folding P2 into P1 and leaving candidate 14 to "build from others" meant no strand owned the cross-trade reading. Repair: in future runs, give a confirmed reading its own row and budget in the round contract. Proposed for the owner; the method is not amended during a run.

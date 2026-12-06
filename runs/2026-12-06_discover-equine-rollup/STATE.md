@@ -3,8 +3,11 @@
 Updated 6 December 2026.
 
 - **Question and use.** Which equine roll-ups, single-trade or cross-trade, in the UK, Western Europe, Denmark and Sweden, deserve Ben's pick for target sourcing (Stage B). See `00_BRIEF.md`.
-- **Scope and corrections.** Geography, readings and AI role were confirmed by Ben on 6 Dec. "Don't worry about B2C vs B2B" (5 Dec). No thresholds have been set.
-- **Current outputs.** Brief and round 1 contract (`RUN_NOTE.md`). Round 1 research is running in five strands (R1 to R5 under `research/`).
-- **Conclusions.** None yet.
-- **Coverage.** 14 candidates, each with a budget set in the round contract. Ledger is filled at round end.
-- **Authorised continuation.** Round 1, then propositions, quick assessments on two to four, an independent audit and `DECISION.md`. Stop there. Stage B (scraping) only on candidates Ben picks.
+- **Scope and corrections.** Geography, readings and AI role were confirmed by Ben on 6 Dec; "don't worry about B2C vs B2B" on 5 Dec. No thresholds set. Austria, Switzerland and Luxembourg were not searched; the owner has been asked.
+- **Current output.** `DECISION.md` (round 1, issued after audit). Quick assessments: `ASSESSMENT_livery-platform.md`, `ASSESSMENT_horse-transport.md`, `ASSESSMENT_equine-vets.md`. `PROPOSITIONS.md` (P1–P11). `AUDIT.md`.
+- **Conclusions, with uncertainty.**
+  - Four themes for choice: A livery, B transport, C vets, D regional cross-trade cluster. Unranked on the deciding variables.
+  - Recommended: A and B to Stage B as sizing scrapes. This is a layer-E price judgment.
+  - Per-site economics and revenue transfer are open everywhere. No transaction prices were found.
+- **Coverage.** About 280 searches. Belgium and Denmark thin; Sweden partial; the therapist, events and insurance strands were cut short.
+- **Authorised continuation.** Stop here. Stage B only on themes Ben picks. No reply means "parked, no reply".

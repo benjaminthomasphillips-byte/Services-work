@@ -56,3 +56,21 @@ Cheque size, platform size, target size thresholds, hold period, return requirem
 - Excluding a trade because a consolidator is present.
 - A UK-only reading presented as a European one.
 - An AI-led shortlist when AI was to be compared, not required.
+
+## Amendment, 6 December 2026: owner's choice after round 1
+
+Owner's words, verbatim: "Run on A and D and B, include switzerland and austria and lux"
+
+- **Stage B authorised** on theme A (livery and equestrian centres), theme B (horse transport) and theme D (regional yard-services cluster).
+- **Geography widened (confirmed):** Switzerland, Austria and Luxembourg are added. Stage B covers 11 countries: UK, IE, NL, BE, LU, DE, AT, CH, FR, DK, SE.
+- **Theme C (vets) not chosen.** It stays on the decision page and is not dropped.
+- **Pre-flight answers for the scraper** (owner set none of these, so the defaults are labelled):
+  - Purpose: market mapping (analyst default from `DECISION.md`).
+  - Size thresholds: none. Yards of 30+ places are flagged as an analyst sensitivity, not filtered.
+  - Ownership: PE-backed, group, franchise, club or association, and municipal are recorded as columns, not used as filters.
+  - Exclusions: none beyond the theme definitions below.
+  - Output: `stageB/` in this run folder.
+- **Theme definitions for sourcing:**
+  - **A:** businesses keeping horses for others or teaching riding: livery yards, pension stables, riding schools, equestrian centres.
+  - **B:** businesses moving horses commercially: authorised transporters and horse shippers. Self-drive horsebox hire is flagged.
+  - **D:** regional yard-service firms: farrier businesses (multi-farrier or with apprentices flagged), equine forage, feed and bedding delivery merchants, arena, surface, stable and fencing builders and maintainers, rug care, and transporters (shared with B). Clusters are read later from regional density.

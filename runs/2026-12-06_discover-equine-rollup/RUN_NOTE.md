@@ -89,3 +89,15 @@ Reviewer: a fresh Claude sub-agent (Opus 5.5), without the drafting conversation
 | 11 | Number mismatches (44% "enough" staff; AIRE membership; Peden Low; UCPA Medium; FR 5,719 scope; FR 2021 date; Saxony arithmetic) | All corrected | Corrected |
 
 **Diagnosis (method 8.1).** Fix 1: the workflow created the wrong incentive. Folding P2 into P1 and leaving candidate 14 to "build from others" meant no strand owned the cross-trade reading. Repair: in future runs, give a confirmed reading its own row and budget in the round contract. Proposed for the owner; the method is not amended during a run.
+
+## Stage B round 1 contract (6 Dec 2026)
+
+- **Authorised by:** the owner, 6 Dec: "Run on A and D and B, include switzerland and austria and lux".
+- **Skill:** `deal-sourcing-scraper` from the `new-idea-assessment` repo (read: pre-flight, Phase 0 source coverage gate, Phase 0.5 smoke test).
+- **Work:**
+  - UK: done here. Sources: the Companies House bulk file (6 Dec 2026, by SIC code and name) and the APHA transporter list.
+  - Four agents: FR+BE+LU; DE+AT+CH; NL+IE; DK+SE. Each runs a Phase 0 source evaluation with a Source Exhaustion Log, a smoke test and a Phase 1 discovery into a standard CSV.
+- **Stopping point:** firm lists with source logs and coverage estimates per theme and country, the merged Excel, and a handover. No enrichment of earnings in this round.
+- **Coverage gate:**
+  - The skill asks 80% of the expected universe for market mapping. Where no expected-universe figure exists, coverage is reported against the best count from round 1 (R1 to R5).
+  - Gaps go to the owner for approval, per the skill.
